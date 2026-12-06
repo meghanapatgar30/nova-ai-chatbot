@@ -1,0 +1,6 @@
+{
+  "name": "NOVA AI – Your Intelligent Assistant",
+  "description": "A general-purpose AI assistant powered by Google Gemini with conversation history, Markdown rendering, syntax-highlighted code blocks, and dark/light themes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
