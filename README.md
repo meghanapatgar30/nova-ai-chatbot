@@ -96,8 +96,7 @@ git push -u origin main
 ---
 
 ## Screenshots
+<img width="950" height="438" alt="image" src="https://github.com/user-attachments/assets/2f04b008-6c25-4e02-9dbf-b380d4fac824" />
+<img width="944" height="434" alt="Screenshot 2026-12-07 120141" src="https://github.com/user-attachments/assets/6306d901-e431-4674-88de-cdcb279decbb" />
 
-> Add screenshots of your live application here before submitting your assignment:
-> - **Welcome Screen (Light Mode)** — Suggested prompts and collapsible sidebar
-> - **Active Chat & Code Highlighting (Dark Mode)** — Multi-turn conversation with syntax-highlighted code blocks and copy buttons
-> - **Mobile View** — Responsive drawer navigation and message composer
+
